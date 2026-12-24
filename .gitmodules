@@ -28,3 +28,6 @@
 [submodule "cm-ant"]
 	path = cm-ant
 	url = https://github.com/cloud-barista/cm-ant
+[submodule "cm-centipede"]
+	path = cm-centipede
+	url = https://github.com/cloud-barista/cm-centipede
